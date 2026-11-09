@@ -85,3 +85,13 @@ hackney_sample = file("tests/test_pdfs/hackney_sample.pdf")
 
 # pdf with no 'resources' on the last page (also has content outside the printable area)
 no_resources_on_last_page = file("tests/test_pdfs/no_resources_on_last_page.pdf")
+
+
+# Notify tag encroachment
+notify_encroachment_in_notify_tag_bounding_box = file(
+    "tests/test_pdfs/notify_encroachment_in_notify_tag_bounding_box.pdf"
+)
+
+notify_tag_encroachment_outside_notify_tag_bbox = file(
+    "tests/test_pdfs/notify_tag_encroachment_outside_notify_tag_bbox.pdf"
+)
