@@ -30,23 +30,27 @@ Example command to test a PDF:
 from app.precompiled import sanitise_file_contents
 import base64
 
+
 def convert(name, prefix):
-  out = sanitise_file_contents(open(f'tests/test_pdfs/{name}.pdf', 'rb').read(), allow_international_letters=True, filename='foo')
-  open(f'{prefix}_{name}.pdf', 'wb').write(base64.b64decode(out['file'].encode('utf-8')))
+    out = sanitise_file_contents(
+        open(f"tests/test_pdfs/{name}.pdf", "rb").read(), allow_international_letters=True, filename="foo"
+    )
+    open(f"{prefix}_{name}.pdf", "wb").write(base64.b64decode(out["file"].encode("utf-8")))
 ```
 
 Suggested PDFs to test with:
 
 ```python
 names = [
-  'no_colour',
-  'example_dwp_pdf',
-  'public_guardian_sample',
-  'address_block_repeated_on_second_page',
-  'landscape_rotated_page',
-  'hackney_sample'
+    "no_colour",
+    "example_dwp_pdf",
+    "public_guardian_sample",
+    "address_block_repeated_on_second_page",
+    "landscape_rotated_page",
+    "hackney_sample",
 ]
 
 # similarly for 'after' your change
-for name in names: convert(name, 'before')
+for name in names:
+    convert(name, "before")
 ```
