@@ -1295,7 +1295,7 @@ moto==5.1.18 \
     --hash=sha256:45298ef7b88561b839f6fe3e9da2a6e2ecd10283c7bf3daf43a07a97465885f9 \
     --hash=sha256:b65aa8fc9032c5c574415451e14fd7da4e43fd50b8bdcb5f10289ad382c25bcf
     # via -r requirements_for_test.in
-notifications-utils @ git+https://github.com/alphagov/notifications-utils.git@e60fe62fe6dcf1100d06aefcd076348bccbf2b72
+notifications-utils @ git+https://github.com/alphagov/notifications-utils.git@a303d7d66660e7e74add2fbc1ecb505afb30040b
     # via -r requirements.txt
 opentelemetry-api==1.45.1 \
     --hash=sha256:aa38ed19bcc084ba42782a73255b3582283eced7ad6dddbd6695189e69adfb75 \
